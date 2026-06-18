@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Fondo -->
+  <rect x="0" y="0" width="1180" height="780" fill="#0f172a"/>
+
+  <!-- Titulo -->
+  <text x="590" y="42" text-anchor="middle" fill="#f8fafc" font-size="30" font-weight="700">Horario Semanal de Estudio</text>
+  <text x="590" y="70" text-anchor="middle" fill="#94a3b8" font-size="16">Programacion · Redes · Ciberseguridad  |  Lunes a Viernes</text>
+
+  <!-- Encabezado de dias -->
+  <g font-size="17" font-weight="700" fill="#0f172a">
+    <rect x="150" y="92" width="190" height="46" rx="8" fill="#e2e8f0"/>
+    <text x="245" y="121" text-anchor="middle">LUNES</text>
+    <rect x="345" y="92" width="190" height="46" rx="8" fill="#e2e8f0"/>
+    <text x="440" y="121" text-anchor="middle">MARTES</text>
+    <rect x="540" y="92" width="190" height="46" rx="8" fill="#e2e8f0"/>
+    <text x="635" y="121" text-anchor="middle">MIERCOLES</text>
+    <rect x="735" y="92" width="190" height="46" rx="8" fill="#e2e8f0"/>
+    <text x="830" y="121" text-anchor="middle">JUEVES</text>
+    <rect x="930" y="92" width="190" height="46" rx="8" fill="#e2e8f0"/>
+    <text x="1025" y="121" text-anchor="middle">VIERNES</text>
+  </g>
+
+  <!-- Columna de horas -->
+  <g font-size="14" font-weight="700" fill="#f8fafc" text-anchor="middle">
+    <rect x="20" y="143" width="125" height="104" rx="8" fill="#1e293b"/>
+    <text x="82" y="190">Bloque 1</text><text x="82" y="210" fill="#94a3b8" font-weight="400">08:00 - 09:30</text>
+    <rect x="20" y="251" width="125" height="104" rx="8" fill="#1e293b"/>
+    <text x="82" y="298">Bloque 2</text><text x="82" y="318" fill="#94a3b8" font-weight="400">10:00 - 11:30</text>
+    <rect x="20" y="359" width="125" height="104" rx="8" fill="#1e293b"/>
+    <text x="82" y="406">Bloque 3</text><text x="82" y="426" fill="#94a3b8" font-weight="400">12:00 - 13:30</text>
+    <rect x="20" y="467" width="125" height="104" rx="8" fill="#1e293b"/>
+    <text x="82" y="514">Bloque 4</text><text x="82" y="534" fill="#94a3b8" font-weight="400">16:00 - 17:30</text>
+    <rect x="20" y="575" width="125" height="104" rx="8" fill="#1e293b"/>
+    <text x="82" y="622">Bloque 5</text><text x="82" y="642" fill="#94a3b8" font-weight="400">18:00 - 19:30</text>
+  </g>
+
+  <!-- Celdas: colores por area
+       Programacion #2563eb | Redes #16a34a | Ciberseguridad #ea580c | Laboratorio #9333ea | Repaso/Proyecto #64748b -->
+  <g font-size="14" fill="#ffffff" text-anchor="middle">
+
+    <!-- ===== LUNES (x=150) ===== -->
+    <rect x="153" y="146" width="184" height="98" rx="8" fill="#2563eb"/>
+    <text x="245" y="188" font-weight="700">Programacion</text><text x="245" y="210" font-size="12.5">Python: bases</text>
+    <rect x="153" y="254" width="184" height="98" rx="8" fill="#16a34a"/>
+    <text x="245" y="296" font-weight="700">Redes</text><text x="245" y="318" font-size="12.5">Teoria CCNA / OSI</text>
+    <rect x="153" y="362" width="184" height="98" rx="8" fill="#9333ea"/>
+    <text x="245" y="404" font-weight="700">Laboratorio</text><text x="245" y="426" font-size="12.5">Packet Tracer</text>
+    <rect x="153" y="470" width="184" height="98" rx="8" fill="#ea580c"/>
+    <text x="245" y="512" font-weight="700">Ciberseguridad</text><text x="245" y="534" font-size="12.5">Fundamentos / CIA</text>
+    <rect x="153" y="578" width="184" height="98" rx="8" fill="#64748b"/>
+    <text x="245" y="620" font-weight="700">Repaso + Git</text><text x="245" y="642" font-size="12.5">Apuntes / commits</text>
+
+    <!-- ===== MARTES (x=345) ===== -->
+    <rect x="348" y="146" width="184" height="98" rx="8" fill="#2563eb"/>
+    <text x="440" y="188" font-weight="700">Programacion</text><text x="440" y="210" font-size="12.5">Estructuras de datos</text>
+    <rect x="348" y="254" width="184" height="98" rx="8" fill="#9333ea"/>
+    <text x="440" y="296" font-weight="700">Linux</text><text x="440" y="318" font-size="12.5">Bash scripting</text>
+    <rect x="348" y="362" width="184" height="98" rx="8" fill="#ea580c"/>
+    <text x="440" y="404" font-weight="700">Ciberseguridad</text><text x="440" y="426" font-size="12.5">TryHackMe</text>
+    <rect x="348" y="470" width="184" height="98" rx="8" fill="#16a34a"/>
+    <text x="440" y="512" font-weight="700">Redes</text><text x="440" y="534" font-size="12.5">Protocolos TCP/IP</text>
+    <rect x="348" y="578" width="184" height="98" rx="8" fill="#64748b"/>
+    <text x="440" y="620" font-weight="700">Proyecto</text><text x="440" y="642" font-size="12.5">Practica personal</text>
+
+    <!-- ===== MIERCOLES (x=540) ===== -->
+    <rect x="543" y="146" width="184" height="98" rx="8" fill="#2563eb"/>
+    <text x="635" y="188" font-weight="700">Programacion</text><text x="635" y="210" font-size="12.5">POO</text>
+    <rect x="543" y="254" width="184" height="98" rx="8" fill="#ea580c"/>
+    <text x="635" y="296" font-weight="700">Ciberseguridad</text><text x="635" y="318" font-size="12.5">Criptografia</text>
+    <rect x="543" y="362" width="184" height="98" rx="8" fill="#9333ea"/>
+    <text x="635" y="404" font-weight="700">Laboratorio</text><text x="635" y="426" font-size="12.5">Wireshark / nmap</text>
+    <rect x="543" y="470" width="184" height="98" rx="8" fill="#16a34a"/>
+    <text x="635" y="512" font-weight="700">Redes</text><text x="635" y="534" font-size="12.5">Subnetting</text>
+    <rect x="543" y="578" width="184" height="98" rx="8" fill="#64748b"/>
+    <text x="635" y="620" font-weight="700">Repaso</text><text x="635" y="642" font-size="12.5">Semana en curso</text>
+
+    <!-- ===== JUEVES (x=735) ===== -->
+    <rect x="738" y="146" width="184" height="98" rx="8" fill="#2563eb"/>
+    <text x="830" y="188" font-weight="700">Programacion</text><text x="830" y="210" font-size="12.5">SQL / Bases de datos</text>
+    <rect x="738" y="254" width="184" height="98" rx="8" fill="#ea580c"/>
+    <text x="830" y="296" font-weight="700">Ciberseguridad</text><text x="830" y="318" font-size="12.5">OWASP / Web</text>
+    <rect x="738" y="362" width="184" height="98" rx="8" fill="#9333ea"/>
+    <text x="830" y="404" font-weight="700">Laboratorio</text><text x="830" y="426" font-size="12.5">Burp Suite</text>
+    <rect x="738" y="470" width="184" height="98" rx="8" fill="#16a34a"/>
+    <text x="830" y="512" font-weight="700">Linux/Win</text><text x="830" y="534" font-size="12.5">Administracion / AD</text>
+    <rect x="738" y="578" width="184" height="98" rx="8" fill="#64748b"/>
+    <text x="830" y="620" font-weight="700">Writeup</text><text x="830" y="642" font-size="12.5">Blog / notas</text>
+
+    <!-- ===== VIERNES (x=930) ===== -->
+    <rect x="933" y="146" width="184" height="98" rx="8" fill="#2563eb"/>
+    <text x="1025" y="188" font-weight="700">Programacion</text><text x="1025" y="210" font-size="12.5">Proyecto / API</text>
+    <rect x="933" y="254" width="184" height="98" rx="8" fill="#16a34a"/>
+    <text x="1025" y="296" font-weight="700">Redes</text><text x="1025" y="318" font-size="12.5">Repaso CCNA</text>
+    <rect x="933" y="362" width="184" height="98" rx="8" fill="#ea580c"/>
+    <text x="1025" y="404" font-weight="700">Ciberseguridad</text><text x="1025" y="426" font-size="12.5">Pentesting</text>
+    <rect x="933" y="470" width="184" height="98" rx="8" fill="#9333ea"/>
+    <text x="1025" y="512" font-weight="700">Laboratorio</text><text x="1025" y="534" font-size="12.5">Hack The Box</text>
+    <rect x="933" y="578" width="184" height="98" rx="8" fill="#64748b"/>
+    <text x="1025" y="620" font-weight="700">CTF / Comunidad</text><text x="1025" y="642" font-size="12.5">Retos y networking</text>
+  </g>
+
+  <!-- Leyenda -->
+  <g font-size="14" fill="#f8fafc">
+    <rect x="20" y="700" width="22" height="22" rx="4" fill="#2563eb"/><text x="50" y="717">Programacion</text>
+    <rect x="180" y="700" width="22" height="22" rx="4" fill="#16a34a"/><text x="210" y="717">Redes</text>
+    <rect x="290" y="700" width="22" height="22" rx="4" fill="#ea580c"/><text x="320" y="717">Ciberseguridad</text>
+    <rect x="460" y="700" width="22" height="22" rx="4" fill="#9333ea"/><text x="490" y="717">Laboratorio / Practica</text>
+    <rect x="680" y="700" width="22" height="22" rx="4" fill="#64748b"/><text x="710" y="717">Repaso / Proyecto / Comunidad</text>
+  </g>
+
+  <text x="1160" y="760" text-anchor="end" fill="#475569" font-size="12">~7.5 h/dia · ajustable a tu disponibilidad</text>
+</svg>
